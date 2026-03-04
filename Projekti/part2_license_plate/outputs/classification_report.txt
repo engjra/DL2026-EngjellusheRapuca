@@ -1,0 +1,12 @@
+Classification report (validation set)
+Total validation samples: 85
+Sum of confusion matrix: 85
+
+              precision    recall  f1-score   support
+
+   car_plate       0.00      0.00      0.00        79
+kosovo_plate       0.07      1.00      0.13         6
+
+    accuracy                           0.07        85
+   macro avg       0.04      0.50      0.07        85
+weighted avg       0.00      0.07      0.01        85

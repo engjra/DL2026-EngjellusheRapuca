@@ -1,0 +1,19 @@
+Section 4 – Practical Application: answers to the assignment questions
+============================================================
+
+Dataset: Moodle/UCI (from Projekti/IrisDataset/)
+(Assignment: use only the dataset from the Deep Learning Moodle page, UCI Machine Learning Repository.)
+
+1. Does changing the hyper-parameters of the CNN improve classification performance?
+   Evidence: hyperparameter comparison (part1_hyperparameter_comparison.png).
+   Best config: Baseline (ReLU, maxpool) with accuracy 0.9655.
+   Discuss in report: compare accuracies across configs; removing max-pooling / more filters / etc.
+
+2. How do you select the best features for training the model?
+   Method: mutual information (part1_feature_selection_mi.png).
+   Feature order by importance (highest first): petal length (cm), petal width (cm), sepal length (cm), sepal width (cm).
+   Discuss in report: use MI to rank features; optionally train with top-k features.
+
+3. Can you identify the features that the CNN has learned from the data?
+   Method: gradient-based sensitivity (part1_cnn_interpretability.png).
+   Discuss in report: which input features the CNN is most sensitive to (learned weights).

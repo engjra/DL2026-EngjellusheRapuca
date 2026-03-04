@@ -1,0 +1,45 @@
+Real-world predictions (predict_real_world.py)
+Deployment set must be disjoint from training data. Do not use images from data/train/.
+---
+Image	Predicted_class	Confidence
+IMG_4772.png	kosovo_plate	0.8972
+IMG_4773.png	kosovo_plate	0.8728
+IMG_4774.png	kosovo_plate	0.9089
+IMG_4775.png	kosovo_plate	0.9238
+IMG_4776.png	kosovo_plate	0.8892
+IMG_4777.png	kosovo_plate	0.8955
+IMG_4778.png	kosovo_plate	0.9066
+IMG_4779.png	kosovo_plate	0.8974
+IMG_4780.png	kosovo_plate	0.8685
+IMG_4781.png	kosovo_plate	0.8258
+IMG_4782.png	kosovo_plate	0.8459
+IMG_4783.png	kosovo_plate	0.8850
+IMG_4784.png	kosovo_plate	0.9145
+IMG_4785.png	kosovo_plate	0.9298
+kosovo_00000.png	kosovo_plate	0.9007
+kosovo_00001.png	kosovo_plate	0.9466
+kosovo_00002.png	kosovo_plate	0.8882
+kosovo_00003.png	car_plate	0.5029
+kosovo_00006.png	kosovo_plate	0.9840
+kosovo_00007.png	kosovo_plate	0.9099
+---
+  IMG_4772.png -> kosovo_plate (confidence: 0.897)
+  IMG_4773.png -> kosovo_plate (confidence: 0.873)
+  IMG_4774.png -> kosovo_plate (confidence: 0.909)
+  IMG_4775.png -> kosovo_plate (confidence: 0.924)
+  IMG_4776.png -> kosovo_plate (confidence: 0.889)
+  IMG_4777.png -> kosovo_plate (confidence: 0.895)
+  IMG_4778.png -> kosovo_plate (confidence: 0.907)
+  IMG_4779.png -> kosovo_plate (confidence: 0.897)
+  IMG_4780.png -> kosovo_plate (confidence: 0.868)
+  IMG_4781.png -> kosovo_plate (confidence: 0.826)
+  IMG_4782.png -> kosovo_plate (confidence: 0.846)
+  IMG_4783.png -> kosovo_plate (confidence: 0.885)
+  IMG_4784.png -> kosovo_plate (confidence: 0.915)
+  IMG_4785.png -> kosovo_plate (confidence: 0.930)
+  kosovo_00000.png -> kosovo_plate (confidence: 0.901)
+  kosovo_00001.png -> kosovo_plate (confidence: 0.947)
+  kosovo_00002.png -> kosovo_plate (confidence: 0.888)
+  kosovo_00003.png -> car_plate (confidence: 0.503)
+  kosovo_00006.png -> kosovo_plate (confidence: 0.984)
+  kosovo_00007.png -> kosovo_plate (confidence: 0.910)

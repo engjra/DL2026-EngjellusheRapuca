@@ -1,0 +1,4 @@
+n_splits=5
+accuracy=0.950355
+error_rate=0.049645
+misclassified=7 total=141
